@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ApiExample/ApiExample.csproj" />
+  <Project Path="consloeBasic/consloeBasic.csproj" />
+</Solution>
