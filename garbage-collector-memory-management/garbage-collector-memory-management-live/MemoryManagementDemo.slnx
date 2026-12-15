@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DisposePattern/DisposePattern.csproj" />
+  <Project Path="GcDemo/GcDemo.csproj" />
+  <Project Path="MemoryBasics/MemoryBasics.csproj" />
+  <Project Path="MemoryRetention/MemoryRetention.csproj" />
+</Solution>
